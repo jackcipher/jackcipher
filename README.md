@@ -12,7 +12,7 @@
 
 ### Hi there 👋
 
-- 🔭 I’m a Senior Backend Engineer [@baijiayun](https://twitter.com/baijiayun) | Ex [Meitu](https://twitter.com/meituofficial)
+- 🔭 I’m a Senior Backend Engineer | Ex [Meitu](https://twitter.com/meituofficial)
 - 💬 Ask me about Go/Kafka/Kubernetes
 - 🌱 I’m currently learning English Accent/Go
 
