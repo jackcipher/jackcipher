@@ -16,8 +16,6 @@
 - 💬 Ask me about Go/Kafka/Kubernetes
 - 🌱 I’m currently learning English Accent/Go
 
-- 📫 How to reach me: [Twitter](https://twitter.com/RealJakeHsu)
-- 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 
 
